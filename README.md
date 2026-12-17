@@ -9,6 +9,12 @@ and what doesn't. The world itself is built elsewhere.
 
 ## What's here
 
+- **[Join A11yVR in VRChat](guides/join-a11yvr-in-vrchat.md)**: from no account to a seat in the world, on a
+  computer, a VR headset or a phone.
+- **[Caption yourself with Chatterbox](guides/caption-yourself-with-chatterbox.md)**: show your own words as
+  captions in the world.
+- **[Accessibility help for the world](guides/world-a11y-help.md)**: what the world does for access, the sounds
+  you'll hear, and how to change it for yourself.
 - **[NVDA add-on](nvda-addon/)**: hear the A11yVR world in VRChat through the NVDA screen reader, in your own
   NVDA voice and on your braille display.
   [Download the latest version](https://github.com/Equal-Entry/A11yVR-official/releases/latest).

@@ -1,0 +1,40 @@
+name: A problem or barrier
+description: Something in the A11yVR world, or one of its tools, didn't work or got in your way.
+labels: ["barrier"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. Everything here is public, so please don't include other guests' names.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you were trying to do, and what got in the way.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the world?
+      description: For example the lobby, the hall, a poll, the Font Lab, or the NVDA add-on.
+  - type: dropdown
+    id: device
+    attributes:
+      label: How were you in VRChat?
+      options:
+        - On a computer, without a headset
+        - On a computer, with a headset
+        - On a Quest headset, on its own
+        - On a phone or tablet
+        - Not sure
+  - type: input
+    id: tools
+    attributes:
+      label: Assistive technology
+      description: For example NVDA 2025.3 with a braille display, a screen magnifier, captions, or none.
+  - type: textarea
+    id: better
+    attributes:
+      label: What would have helped?
+      description: Optional.

@@ -1,0 +1,19 @@
+name: An idea or comment
+description: Something you'd like in the A11yVR world, or a comment on it.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everything here is public, so please don't include other guests' names.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or comment
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who would it help, and how?
+      description: Optional.

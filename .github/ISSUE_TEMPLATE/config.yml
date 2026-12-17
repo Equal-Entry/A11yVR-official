@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and conversation
+    url: https://github.com/Equal-Entry/A11yVR-official/discussions
+    about: Ask a question or talk about the A11yVR world with others.
